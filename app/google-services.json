@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1098635796135",
+    "project_id": "tuyyoapp-7daa5",
+    "storage_bucket": "tuyyoapp-7daa5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1098635796135:android:47b9c7d71922af68e6c582",
+        "android_client_info": {
+          "package_name": "com.brayandeveloper.tuyyojoyeria"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB94wli3NiVgryaCfCNfGRfbJOyQ7KynFU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

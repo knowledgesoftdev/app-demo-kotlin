@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Directorio de archivos externos de la aplicación -->
+    <external-files-path
+        name="external_files"
+        path="." />
+    
+    <!-- Directorio específico para tickets -->
+    <external-files-path
+        name="tickets"
+        path="TuYYoJoyeria/Tickets" />
+    
+    <!-- Directorio de caché para archivos temporales -->
+    <external-cache-path
+        name="external_cache"
+        path="." />
+    
+    <!-- Directorio interno de archivos -->
+    <files-path
+        name="internal_files"
+        path="." />
+</paths>
